@@ -1,0 +1,6 @@
+[submodule "Sanjay-ARCH-DATASETS"]
+	path = Sanjay-ARCH-DATASETS
+	url = https://github.com/SRrollins/Sanjay-ARCH-DATASETS
+[submodule "LLM-ARCH-GEN-DATASETS"]
+	path = LLM-ARCH-GEN-DATASETS
+	url = https://github.com/SRrollins/LLM-ARCH-GEN-DATASETS
